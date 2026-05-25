@@ -1,0 +1,1827 @@
+[
+  {
+    "title": "OpenAI Launches GPT-5 with Unprecedented Reasoning Capabilities",
+    "word_count": 186,
+    "sentence_count": 9,
+    "topic": "Technology",
+    "topic_scores": {
+      "Technology": 0.7317,
+      "Science": 0.2683,
+      "Politics": 0.0,
+      "Business": 0.0,
+      "Sports": 0.0,
+      "Health": 0.0,
+      "Environment": 0.0
+    },
+    "sentiment": {
+      "overall": "NEGATIVE",
+      "score": -1.0,
+      "pos_words": 0,
+      "neg_words": 3,
+      "sentences": [
+        {
+          "sentence": "OpenAI Launches GPT-5 with Unprecedented Reasoning Capabilities.",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "OpenAI has officially launched GPT-5, its most advanced artificial intelligence\n        model to dat",
+          "sentiment": "NEGATIVE",
+          "pos_hits": 0,
+          "neg_hits": 1
+        },
+        {
+          "sentence": "The new model, unveiled by CEO Sam Altman at a San Francisco press conference,\n        demonstrates ",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Microsoft, which has invested over $13 billion in OpenAI, announced it will\n        integrate GPT-5 ",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Google and Anthropic are expected to respond with their own\n        next-generation models in the co",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Researchers at MIT and Stanford have praised the model's ability to handle\n        complex scientifi",
+          "sentiment": "NEGATIVE",
+          "pos_hits": 0,
+          "neg_hits": 2
+        },
+        {
+          "sentence": "The European Union's AI Act\n        regulators confirmed they are reviewing the new model's deployme",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "GPT-5 is available via API starting today, with enterprise pricing announced\n        at $0.015 per t",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "OpenAI reported that early benchmarks show\n        GPT-5 outperforms human experts on over 87% of st",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        }
+      ]
+    },
+    "entities": {
+      "ORG": [
+        "OpenAI Launches GPT-5",
+        "Microsoft",
+        "Google",
+        "MIT",
+        "Stanford",
+        "The European Union's",
+        "API"
+      ],
+      "PERSON": [
+        "OpenAI",
+        "Sam Altman",
+        "Elon Musk"
+      ],
+      "GPE": [
+        "San Francisco",
+        "OpenAI",
+        "AI"
+      ],
+      "MONEY": [
+        "over $13 billion",
+        "0.015"
+      ],
+      "DATE": [
+        "next quarter",
+        "the coming months",
+        "today"
+      ],
+      "PERCENT": [
+        "over 87%"
+      ]
+    },
+    "top_entities": [
+      [
+        "OpenAI",
+        "PERSON",
+        3
+      ],
+      [
+        "Microsoft",
+        "ORG",
+        2
+      ],
+      [
+        "OpenAI Launches GPT-5",
+        "ORG",
+        1
+      ],
+      [
+        "Sam Altman",
+        "PERSON",
+        1
+      ],
+      [
+        "San Francisco",
+        "GPE",
+        1
+      ]
+    ],
+    "keywords": [
+      [
+        "gpt-5",
+        5
+      ],
+      [
+        "model",
+        5
+      ],
+      [
+        "openai",
+        4
+      ],
+      [
+        "reasoning",
+        3
+      ],
+      [
+        "unprecedented",
+        2
+      ],
+      [
+        "problem",
+        2
+      ],
+      [
+        "new",
+        2
+      ],
+      [
+        "generation",
+        2
+      ],
+      [
+        "microsoft",
+        2
+      ],
+      [
+        "launches",
+        1
+      ]
+    ],
+    "noun_phrases": [
+      "OpenAI Launches GPT-5",
+      "Unprecedented Reasoning Capabilities",
+      "OpenAI",
+      "GPT-5",
+      "its most advanced artificial intelligence\n        model",
+      "date",
+      "unprecedented reasoning and problem-solving capabilities",
+      "The new model",
+      "CEO Sam Altman",
+      "a San Francisco press conference"
+    ],
+    "verb_actions": [
+      {
+        "verb": "launch",
+        "subject": [
+          "OpenAI"
+        ],
+        "object": [
+          "GPT-5"
+        ],
+        "sent": "OpenAI has officially launched GPT-5, its most advanced artificial intelligence\n..."
+      },
+      {
+        "verb": "boast",
+        "subject": [],
+        "object": [
+          "capabilities"
+        ],
+        "sent": "OpenAI has officially launched GPT-5, its most advanced artificial intelligence\n..."
+      },
+      {
+        "verb": "demonstrate",
+        "subject": [
+          "model"
+        ],
+        "object": [
+          "improvements"
+        ],
+        "sent": "The new model, unveiled by CEO Sam Altman at a San Francisco press conference,\n ..."
+      },
+      {
+        "verb": "invest",
+        "subject": [
+          "which"
+        ],
+        "object": [
+          "billion"
+        ],
+        "sent": "Microsoft, which has invested over $13 billion in OpenAI, announced it will\n    ..."
+      },
+      {
+        "verb": "announce",
+        "subject": [
+          "Microsoft"
+        ],
+        "object": [],
+        "sent": "Microsoft, which has invested over $13 billion in OpenAI, announced it will\n    ..."
+      },
+      {
+        "verb": "integrate",
+        "subject": [
+          "it"
+        ],
+        "object": [
+          "GPT-5"
+        ],
+        "sent": "Microsoft, which has invested over $13 billion in OpenAI, announced it will\n    ..."
+      },
+      {
+        "verb": "start",
+        "subject": [],
+        "object": [
+          "quarter"
+        ],
+        "sent": "Microsoft, which has invested over $13 billion in OpenAI, announced it will\n    ..."
+      },
+      {
+        "verb": "expect",
+        "subject": [
+          "Google"
+        ],
+        "object": [],
+        "sent": "Google and Anthropic are expected to respond with their own\n        next-generat..."
+      },
+      {
+        "verb": "praise",
+        "subject": [
+          "Researchers"
+        ],
+        "object": [
+          "ability"
+        ],
+        "sent": "Researchers at MIT and Stanford have praised the model's ability to handle\n     ..."
+      },
+      {
+        "verb": "handle",
+        "subject": [],
+        "object": [
+          "problems"
+        ],
+        "sent": "Researchers at MIT and Stanford have praised the model's ability to handle\n     ..."
+      }
+    ],
+    "pos_summary": {
+      "NOUN": 44,
+      "PROPN": 31,
+      "VERB": 24,
+      "ADJ": 22,
+      "ADP": 21,
+      "AUX": 7,
+      "PRON": 7,
+      "DET": 7,
+      "CCONJ": 6,
+      "NUM": 6,
+      "PART": 5,
+      "ADV": 2,
+      "SYM": 2,
+      "SCONJ": 2
+    },
+    "_meta": {
+      "source": "TechCrunch",
+      "date": "2025-03-15",
+      "id": 1
+    }
+  },
+  {
+    "title": "Federal Reserve Raises Interest Rates Amid Persistent Inflation Fears",
+    "word_count": 194,
+    "sentence_count": 8,
+    "topic": "Business",
+    "topic_scores": {
+      "Business": 0.5,
+      "Politics": 0.3333,
+      "Technology": 0.1667,
+      "Sports": 0.0,
+      "Health": 0.0,
+      "Environment": 0.0,
+      "Science": 0.0
+    },
+    "sentiment": {
+      "overall": "POSITIVE",
+      "score": 0.3333,
+      "pos_words": 4,
+      "neg_words": 2,
+      "sentences": [
+        {
+          "sentence": "Federal Reserve Raises Interest Rates Amid Persistent Inflation Fears.",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "The Federal Reserve raised its benchmark interest rate by 25 basis points on\n        Wednesday, push",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Fed Chair Jerome Powell emphasized in a press conference that the central bank\n        remains commi",
+          "sentiment": "POSITIVE",
+          "pos_hits": 1,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Wall Street reacted negatively, with the S&P 500 falling\n        1.8% and the Dow Jones Industrial A",
+          "sentiment": "NEGATIVE",
+          "pos_hits": 0,
+          "neg_hits": 1
+        },
+        {
+          "sentence": "Treasury Secretary Janet Yellen acknowledged the difficult economic environment\n        but expresse",
+          "sentiment": "POSITIVE",
+          "pos_hits": 1,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Goldman Sachs and JPMorgan Chase both revised their GDP growth forecasts\n        downward, with Gold",
+          "sentiment": "POSITIVE",
+          "pos_hits": 2,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Small business owners across America reported increasing difficulty accessing\n        credit, with t",
+          "sentiment": "NEGATIVE",
+          "pos_hits": 0,
+          "neg_hits": 1
+        },
+        {
+          "sentence": "Congress is\n        expected to hold hearings on the Fed's aggressive monetary policy next month.",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        }
+      ]
+    },
+    "entities": {
+      "ORG": [
+        "Federal Reserve",
+        "The Federal Reserve",
+        "Fed",
+        "Treasury",
+        "Goldman Sachs",
+        "JPMorgan Chase",
+        "Goldman",
+        "the National Federation of Independent Business",
+        "Congress"
+      ],
+      "CARDINAL": [
+        "25",
+        "600"
+      ],
+      "DATE": [
+        "Wednesday",
+        "22-year",
+        "three years",
+        "the full year",
+        "2008",
+        "next month"
+      ],
+      "PERCENT": [
+        "5.75%",
+        "2%",
+        "1.8%",
+        "just 1.2%"
+      ],
+      "PERSON": [
+        "Jerome Powell",
+        "Janet Yellen"
+      ],
+      "GPE": [
+        "U.S.",
+        "America"
+      ]
+    },
+    "top_entities": [
+      [
+        "Fed",
+        "ORG",
+        3
+      ],
+      [
+        "Federal Reserve",
+        "ORG",
+        1
+      ],
+      [
+        "The Federal Reserve",
+        "ORG",
+        1
+      ],
+      [
+        "25",
+        "CARDINAL",
+        1
+      ],
+      [
+        "Wednesday",
+        "DATE",
+        1
+      ]
+    ],
+    "keywords": [
+      [
+        "federal",
+        3
+      ],
+      [
+        "rate",
+        3
+      ],
+      [
+        "year",
+        3
+      ],
+      [
+        "fed",
+        3
+      ],
+      [
+        "growth",
+        3
+      ],
+      [
+        "reserve",
+        2
+      ],
+      [
+        "interest",
+        2
+      ],
+      [
+        "inflation",
+        2
+      ],
+      [
+        "point",
+        2
+      ],
+      [
+        "economic",
+        2
+      ]
+    ],
+    "noun_phrases": [
+      "Federal Reserve",
+      "Interest Rates",
+      "Persistent Inflation Fears",
+      "The Federal Reserve",
+      "its benchmark interest rate",
+      "25 basis points",
+      "Wednesday",
+      "the federal funds rate",
+      "a 22-year high",
+      "5.75%"
+    ],
+    "verb_actions": [
+      {
+        "verb": "raise",
+        "subject": [
+          "Reserve"
+        ],
+        "object": [
+          "Rates"
+        ],
+        "sent": "Federal Reserve Raises Interest Rates Amid Persistent Inflation Fears...."
+      },
+      {
+        "verb": "raise",
+        "subject": [
+          "Reserve"
+        ],
+        "object": [
+          "rate"
+        ],
+        "sent": "The Federal Reserve raised its benchmark interest rate by 25 basis points on\n   ..."
+      },
+      {
+        "verb": "push",
+        "subject": [],
+        "object": [
+          "rate"
+        ],
+        "sent": "The Federal Reserve raised its benchmark interest rate by 25 basis points on\n   ..."
+      },
+      {
+        "verb": "continue",
+        "subject": [
+          "policymakers"
+        ],
+        "object": [
+          "battle"
+        ],
+        "sent": "The Federal Reserve raised its benchmark interest rate by 25 basis points on\n   ..."
+      },
+      {
+        "verb": "remain",
+        "subject": [
+          "that"
+        ],
+        "object": [],
+        "sent": "The Federal Reserve raised its benchmark interest rate by 25 basis points on\n   ..."
+      },
+      {
+        "verb": "emphasize",
+        "subject": [
+          "Powell"
+        ],
+        "object": [],
+        "sent": "Fed Chair Jerome Powell emphasized in a press conference that the central bank\n ..."
+      },
+      {
+        "verb": "remain",
+        "subject": [
+          "bank"
+        ],
+        "object": [],
+        "sent": "Fed Chair Jerome Powell emphasized in a press conference that the central bank\n ..."
+      },
+      {
+        "verb": "restore",
+        "subject": [],
+        "object": [
+          "stability"
+        ],
+        "sent": "Fed Chair Jerome Powell emphasized in a press conference that the central bank\n ..."
+      },
+      {
+        "verb": "react",
+        "subject": [
+          "Street"
+        ],
+        "object": [],
+        "sent": "Wall Street reacted negatively, with the S&P 500 falling\n        1.8% and the Do..."
+      },
+      {
+        "verb": "drop",
+        "subject": [
+          "Average"
+        ],
+        "object": [
+          "points"
+        ],
+        "sent": "Wall Street reacted negatively, with the S&P 500 falling\n        1.8% and the Do..."
+      }
+    ],
+    "pos_summary": {
+      "NOUN": 44,
+      "PROPN": 36,
+      "VERB": 23,
+      "ADP": 22,
+      "ADJ": 17,
+      "DET": 17,
+      "NUM": 10,
+      "PRON": 6,
+      "SCONJ": 5,
+      "ADV": 5,
+      "AUX": 3,
+      "PART": 3,
+      "CCONJ": 3
+    },
+    "_meta": {
+      "source": "Reuters",
+      "date": "2025-03-18",
+      "id": 2
+    }
+  },
+  {
+    "title": "WHO Declares New Respiratory Virus a Global Health Emergency",
+    "word_count": 178,
+    "sentence_count": 8,
+    "topic": "Health",
+    "topic_scores": {
+      "Health": 0.5729,
+      "Technology": 0.2083,
+      "Science": 0.1146,
+      "Politics": 0.1042,
+      "Business": 0.0,
+      "Sports": 0.0,
+      "Environment": 0.0
+    },
+    "sentiment": {
+      "overall": "NEGATIVE",
+      "score": -1.0,
+      "pos_words": 0,
+      "neg_words": 1,
+      "sentences": [
+        {
+          "sentence": "WHO Declares New Respiratory Virus a Global Health Emergency.",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "The World Health Organization declared a Public Health Emergency of International\n        Concern on",
+          "sentiment": "NEGATIVE",
+          "pos_hits": 0,
+          "neg_hits": 1
+        },
+        {
+          "sentence": "WHO Director-General Dr. Tedros Adhanom Ghebreyesus urged calm while calling\n        for immediate i",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "The virus has infected approximately\n        180,000 people globally, with a case fatality rate of 2",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Pfizer and Moderna both announced emergency research programs to develop vaccines\n        using the ",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Scientists at Oxford University's Jenner Institute said initial genomic sequencing\n        suggests ",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Governments in Europe, Asia, and North America began implementing precautionary\n        travel restr",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "The U.S. Centers for Disease Control confirmed 2,400 cases domestically, with\n        clusters ident",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        }
+      ]
+    },
+    "entities": {
+      "ORG": [
+        "The World Health Organization",
+        "a Public Health Emergency of International",
+        "COVID-19",
+        "Oxford University's",
+        "Jenner Institute",
+        "The U.S. Centers for Disease Control"
+      ],
+      "DATE": [
+        "Thursday",
+        "three weeks"
+      ],
+      "PRODUCT": [
+        "RSV-X"
+      ],
+      "CARDINAL": [
+        "34",
+        "six",
+        "180,000",
+        "2,400"
+      ],
+      "GPE": [
+        "Jakarta",
+        "Indonesia",
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "PERSON": [
+        "Tedros Adhanom Ghebreyesus",
+        "Pfizer",
+        "Moderna"
+      ],
+      "PERCENT": [
+        "2.3%"
+      ],
+      "LOC": [
+        "Europe",
+        "Asia",
+        "North America"
+      ]
+    },
+    "top_entities": [
+      [
+        "The World Health Organization",
+        "ORG",
+        1
+      ],
+      [
+        "a Public Health Emergency of International",
+        "ORG",
+        1
+      ],
+      [
+        "Thursday",
+        "DATE",
+        1
+      ],
+      [
+        "RSV-X",
+        "PRODUCT",
+        1
+      ],
+      [
+        "34",
+        "CARDINAL",
+        1
+      ]
+    ],
+    "keywords": [
+      [
+        "virus",
+        4
+      ],
+      [
+        "health",
+        3
+      ],
+      [
+        "emergency",
+        3
+      ],
+      [
+        "new",
+        2
+      ],
+      [
+        "respiratory",
+        2
+      ],
+      [
+        "public",
+        2
+      ],
+      [
+        "international",
+        2
+      ],
+      [
+        "initial",
+        2
+      ],
+      [
+        "case",
+        2
+      ],
+      [
+        "vaccine",
+        2
+      ]
+    ],
+    "noun_phrases": [
+      "New Respiratory Virus",
+      "a Global Health Emergency",
+      "The World Health Organization",
+      "a Public Health Emergency",
+      "International\n        Concern",
+      "Thursday",
+      "a novel respiratory virus",
+      "RSV-X",
+      "34 countries",
+      "six continents"
+    ],
+    "verb_actions": [
+      {
+        "verb": "declare",
+        "subject": [
+          "WHO"
+        ],
+        "object": [
+          "Virus",
+          "Emergency"
+        ],
+        "sent": "WHO Declares New Respiratory Virus a Global Health Emergency...."
+      },
+      {
+        "verb": "declare",
+        "subject": [
+          "Organization"
+        ],
+        "object": [
+          "Emergency"
+        ],
+        "sent": "The World Health Organization declared a Public Health Emergency of Internationa..."
+      },
+      {
+        "verb": "spread",
+        "subject": [
+          "virus"
+        ],
+        "object": [],
+        "sent": "The World Health Organization declared a Public Health Emergency of Internationa..."
+      },
+      {
+        "verb": "urge",
+        "subject": [
+          "Ghebreyesus"
+        ],
+        "object": [
+          "calm"
+        ],
+        "sent": "WHO Director-General Dr. Tedros Adhanom Ghebreyesus urged calm while calling\n   ..."
+      },
+      {
+        "verb": "infect",
+        "subject": [
+          "virus"
+        ],
+        "object": [
+          "people"
+        ],
+        "sent": "The virus has infected approximately\n        180,000 people globally, with a cas..."
+      },
+      {
+        "verb": "affect",
+        "subject": [],
+        "object": [
+          "patients"
+        ],
+        "sent": "The virus has infected approximately\n        180,000 people globally, with a cas..."
+      },
+      {
+        "verb": "announce",
+        "subject": [
+          "Pfizer"
+        ],
+        "object": [],
+        "sent": "Pfizer and Moderna both announced emergency research programs to develop vaccine..."
+      },
+      {
+        "verb": "develop",
+        "subject": [
+          "programs"
+        ],
+        "object": [
+          "vaccines"
+        ],
+        "sent": "Pfizer and Moderna both announced emergency research programs to develop vaccine..."
+      },
+      {
+        "verb": "say",
+        "subject": [
+          "Scientists"
+        ],
+        "object": [],
+        "sent": "Scientists at Oxford University's Jenner Institute said initial genomic sequenci..."
+      },
+      {
+        "verb": "suggest",
+        "subject": [
+          "sequencing"
+        ],
+        "object": [],
+        "sent": "Scientists at Oxford University's Jenner Institute said initial genomic sequenci..."
+      }
+    ],
+    "pos_summary": {
+      "PROPN": 45,
+      "NOUN": 38,
+      "VERB": 20,
+      "ADP": 19,
+      "ADJ": 16,
+      "DET": 10,
+      "PRON": 6,
+      "NUM": 6,
+      "CCONJ": 6,
+      "ADV": 5,
+      "AUX": 3,
+      "SCONJ": 2,
+      "PART": 2
+    },
+    "_meta": {
+      "source": "BBC Health",
+      "date": "2025-03-20",
+      "id": 3
+    }
+  },
+  {
+    "title": "Amazon Rainforest Suffers Record Deforestation in 2024",
+    "word_count": 190,
+    "sentence_count": 8,
+    "topic": "Environment",
+    "topic_scores": {
+      "Environment": 0.446,
+      "Technology": 0.2703,
+      "Science": 0.1487,
+      "Politics": 0.1351,
+      "Business": 0.0,
+      "Sports": 0.0,
+      "Health": 0.0
+    },
+    "sentiment": {
+      "overall": "NEUTRAL",
+      "score": 0.0,
+      "pos_words": 2,
+      "neg_words": 2,
+      "sentences": [
+        {
+          "sentence": "Amazon Rainforest Suffers Record Deforestation in 2024.",
+          "sentiment": "NEGATIVE",
+          "pos_hits": 0,
+          "neg_hits": 1
+        },
+        {
+          "sentence": "Brazil's National Institute for Space Research reported that the Amazon rainforest\n        lost a re",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "President Luiz In\u00e1cio Lula da Silva, who had promised to achieve zero deforestation\n        by 2030,",
+          "sentiment": "POSITIVE",
+          "pos_hits": 1,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "The data showed that illegal mining operations and cattle ranching\n        expansion were the primar",
+          "sentiment": "NEGATIVE",
+          "pos_hits": 0,
+          "neg_hits": 1
+        },
+        {
+          "sentence": "Scientists at Brazil's INPE institute warned that the Amazon is approaching a\n        tipping point ",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "The Amazon currently stores an estimated\n        150 billion tons of carbon.",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "The United Nations Environment Programme called for emergency international\n        funding to suppo",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Germany and Norway, which\n        together contribute over $1 billion annually to the Amazon Fund, t",
+          "sentiment": "POSITIVE",
+          "pos_hits": 1,
+          "neg_hits": 0
+        }
+      ]
+    },
+    "entities": {
+      "ORG": [
+        "Amazon Rainforest Suffers",
+        "National Institute for Space Research",
+        "Amazon",
+        "Greenpeace",
+        "WWF",
+        "INPE institute",
+        "The United Nations Environment Programme",
+        "the Amazon Fund"
+      ],
+      "DATE": [
+        "2024",
+        "2019",
+        "2030",
+        "annually",
+        "2026"
+      ],
+      "GPE": [
+        "Brazil",
+        "Germany",
+        "Norway"
+      ],
+      "QUANTITY": [
+        "13,235 square kilometers",
+        "billions of tons",
+        "150 billion tons"
+      ],
+      "PERSON": [
+        "Luiz In\u00e1cio Lula da Silva",
+        "Amazonas"
+      ],
+      "CARDINAL": [
+        "zero"
+      ],
+      "PRODUCT": [
+        "Para"
+      ],
+      "MONEY": [
+        "over $1 billion"
+      ]
+    },
+    "top_entities": [
+      [
+        "Brazil",
+        "GPE",
+        3
+      ],
+      [
+        "Amazon",
+        "ORG",
+        3
+      ],
+      [
+        "2024",
+        "DATE",
+        2
+      ],
+      [
+        "Amazon Rainforest Suffers",
+        "ORG",
+        1
+      ],
+      [
+        "National Institute for Space Research",
+        "ORG",
+        1
+      ]
+    ],
+    "keywords": [
+      [
+        "amazon",
+        5
+      ],
+      [
+        "record",
+        3
+      ],
+      [
+        "deforestation",
+        3
+      ],
+      [
+        "brazil",
+        3
+      ],
+      [
+        "rainforest",
+        2
+      ],
+      [
+        "institute",
+        2
+      ],
+      [
+        "forest",
+        2
+      ],
+      [
+        "climate",
+        2
+      ],
+      [
+        "scientist",
+        2
+      ],
+      [
+        "environmental",
+        2
+      ]
+    ],
+    "noun_phrases": [
+      "Amazon Rainforest",
+      "Record Deforestation",
+      "Brazil's National Institute",
+      "Space Research",
+      "the Amazon rainforest",
+      "a record 13,235 square kilometers",
+      "forest cover",
+      "the\n        previous record",
+      "alarm",
+      "climate scientists"
+    ],
+    "verb_actions": [
+      {
+        "verb": "suffer",
+        "subject": [
+          "Rainforest"
+        ],
+        "object": [
+          "Deforestation"
+        ],
+        "sent": "Amazon Rainforest Suffers Record Deforestation in 2024...."
+      },
+      {
+        "verb": "report",
+        "subject": [
+          "Institute"
+        ],
+        "object": [],
+        "sent": "Brazil's National Institute for Space Research reported that the Amazon rainfore..."
+      },
+      {
+        "verb": "lose",
+        "subject": [
+          "rainforest"
+        ],
+        "object": [
+          "kilometers"
+        ],
+        "sent": "Brazil's National Institute for Space Research reported that the Amazon rainfore..."
+      },
+      {
+        "verb": "surpass",
+        "subject": [],
+        "object": [
+          "record"
+        ],
+        "sent": "Brazil's National Institute for Space Research reported that the Amazon rainfore..."
+      },
+      {
+        "verb": "raise",
+        "subject": [],
+        "object": [
+          "alarm"
+        ],
+        "sent": "Brazil's National Institute for Space Research reported that the Amazon rainfore..."
+      },
+      {
+        "verb": "promise",
+        "subject": [
+          "who"
+        ],
+        "object": [],
+        "sent": "President Luiz In\u00e1cio Lula da Silva, who had promised to achieve zero deforestat..."
+      },
+      {
+        "verb": "achieve",
+        "subject": [],
+        "object": [
+          "deforestation"
+        ],
+        "sent": "President Luiz In\u00e1cio Lula da Silva, who had promised to achieve zero deforestat..."
+      },
+      {
+        "verb": "face",
+        "subject": [
+          "Silva"
+        ],
+        "object": [
+          "criticism"
+        ],
+        "sent": "President Luiz In\u00e1cio Lula da Silva, who had promised to achieve zero deforestat..."
+      },
+      {
+        "verb": "include",
+        "subject": [],
+        "object": [
+          "Greenpeace"
+        ],
+        "sent": "President Luiz In\u00e1cio Lula da Silva, who had promised to achieve zero deforestat..."
+      },
+      {
+        "verb": "show",
+        "subject": [
+          "data"
+        ],
+        "object": [],
+        "sent": "The data showed that illegal mining operations and cattle ranching\n        expan..."
+      }
+    ],
+    "pos_summary": {
+      "NOUN": 42,
+      "PROPN": 34,
+      "VERB": 26,
+      "ADP": 21,
+      "DET": 14,
+      "NUM": 11,
+      "ADJ": 10,
+      "CCONJ": 7,
+      "PART": 6,
+      "ADV": 6,
+      "SCONJ": 4,
+      "PRON": 4,
+      "AUX": 4,
+      "SYM": 1
+    },
+    "_meta": {
+      "source": "The Guardian",
+      "date": "2025-03-10",
+      "id": 4
+    }
+  },
+  {
+    "title": "India Wins Cricket World Cup in Historic Final Against Australia",
+    "word_count": 191,
+    "sentence_count": 8,
+    "topic": "Sports",
+    "topic_scores": {
+      "Sports": 0.6667,
+      "Politics": 0.2222,
+      "Technology": 0.1111,
+      "Business": 0.0,
+      "Health": 0.0,
+      "Environment": 0.0,
+      "Science": 0.0
+    },
+    "sentiment": {
+      "overall": "POSITIVE",
+      "score": 1.0,
+      "pos_words": 4,
+      "neg_words": 0,
+      "sentences": [
+        {
+          "sentence": "India Wins Cricket World Cup in Historic Final Against Australia.",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "India claimed their third Cricket World Cup title in a breathtaking final against\n        Australia ",
+          "sentiment": "POSITIVE",
+          "pos_hits": 1,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Captain Rohit Sharma\n        led from the front with a magnificent 121-run innings, while spinner Ra",
+          "sentiment": "POSITIVE",
+          "pos_hits": 1,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "The match, watched by an estimated 650 million viewers globally, was described\n        by former Aus",
+          "sentiment": "POSITIVE",
+          "pos_hits": 1,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Virat Kohli, who retired from international cricket last year,\n        was seen celebrating in the s",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Prime Minister Narendra Modi personally congratulated the team and announced\n        a national holi",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "The Board of Control for Cricket\n        in India confirmed that each player would receive a prize o",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Australia's coach Andrew McDonald acknowledged India's superiority throughout\n        the tournament",
+          "sentiment": "POSITIVE",
+          "pos_hits": 1,
+          "neg_hits": 0
+        }
+      ]
+    },
+    "entities": {
+      "GPE": [
+        "India",
+        "Australia",
+        "Ahmedabad"
+      ],
+      "ORDINAL": [
+        "third"
+      ],
+      "EVENT": [
+        "Cricket World Cup",
+        "World Cup"
+      ],
+      "PERSON": [
+        "Narendra Modi Stadium",
+        "Rohit Sharma",
+        "Ravindra",
+        "Ricky Ponting",
+        "Virat Kohli",
+        "Jay Shah",
+        "Narendra Modi",
+        "Andrew McDonald",
+        "Shubman Gill"
+      ],
+      "CARDINAL": [
+        "47",
+        "135,000",
+        "121",
+        "five",
+        "an estimated 650 million",
+        "5",
+        "876",
+        "nine"
+      ],
+      "NORP": [
+        "Australian"
+      ],
+      "DATE": [
+        "last year"
+      ],
+      "ORG": [
+        "BCCI",
+        "The Board of Control for Cricket"
+      ]
+    },
+    "top_entities": [
+      [
+        "India",
+        "GPE",
+        4
+      ],
+      [
+        "Australia",
+        "GPE",
+        3
+      ],
+      [
+        "third",
+        "ORDINAL",
+        1
+      ],
+      [
+        "Cricket World Cup",
+        "EVENT",
+        1
+      ],
+      [
+        "Narendra Modi Stadium",
+        "PERSON",
+        1
+      ]
+    ],
+    "keywords": [
+      [
+        "cricket",
+        5
+      ],
+      [
+        "india",
+        4
+      ],
+      [
+        "run",
+        4
+      ],
+      [
+        "world",
+        3
+      ],
+      [
+        "cup",
+        3
+      ],
+      [
+        "final",
+        3
+      ],
+      [
+        "australia",
+        3
+      ],
+      [
+        "historic",
+        2
+      ],
+      [
+        "narendra",
+        2
+      ],
+      [
+        "modi",
+        2
+      ]
+    ],
+    "noun_phrases": [
+      "India Wins Cricket World Cup",
+      "Historic Final",
+      "Australia",
+      "India",
+      "their third Cricket World Cup title",
+      "a breathtaking final",
+      "the newly constructed Narendra Modi Stadium",
+      "Ahmedabad",
+      "47 runs",
+      "a record crowd"
+    ],
+    "verb_actions": [
+      {
+        "verb": "claim",
+        "subject": [
+          "India"
+        ],
+        "object": [
+          "title"
+        ],
+        "sent": "India claimed their third Cricket World Cup title in a breathtaking final agains..."
+      },
+      {
+        "verb": "lead",
+        "subject": [
+          "Sharma"
+        ],
+        "object": [],
+        "sent": "Captain Rohit Sharma\n        led from the front with a magnificent 121-run innin..."
+      },
+      {
+        "verb": "take",
+        "subject": [
+          "Jadeja"
+        ],
+        "object": [
+          "wickets"
+        ],
+        "sent": "Captain Rohit Sharma\n        led from the front with a magnificent 121-run innin..."
+      },
+      {
+        "verb": "seal",
+        "subject": [],
+        "object": [
+          "victory"
+        ],
+        "sent": "Captain Rohit Sharma\n        led from the front with a magnificent 121-run innin..."
+      },
+      {
+        "verb": "describe",
+        "subject": [
+          "match"
+        ],
+        "object": [],
+        "sent": "The match, watched by an estimated 650 million viewers globally, was described\n ..."
+      },
+      {
+        "verb": "retire",
+        "subject": [
+          "who"
+        ],
+        "object": [],
+        "sent": "Virat Kohli, who retired from international cricket last year,\n        was seen ..."
+      },
+      {
+        "verb": "see",
+        "subject": [
+          "Kohli"
+        ],
+        "object": [],
+        "sent": "Virat Kohli, who retired from international cricket last year,\n        was seen ..."
+      },
+      {
+        "verb": "congratulate",
+        "subject": [
+          "Modi"
+        ],
+        "object": [
+          "team"
+        ],
+        "sent": "Prime Minister Narendra Modi personally congratulated the team and announced\n   ..."
+      },
+      {
+        "verb": "announce",
+        "subject": [],
+        "object": [
+          "holiday"
+        ],
+        "sent": "Prime Minister Narendra Modi personally congratulated the team and announced\n   ..."
+      },
+      {
+        "verb": "celebrate",
+        "subject": [],
+        "object": [
+          "victory"
+        ],
+        "sent": "Prime Minister Narendra Modi personally congratulated the team and announced\n   ..."
+      }
+    ],
+    "pos_summary": {
+      "PROPN": 46,
+      "NOUN": 37,
+      "ADP": 28,
+      "VERB": 21,
+      "DET": 19,
+      "ADJ": 13,
+      "NUM": 9,
+      "PART": 5,
+      "PRON": 3,
+      "ADV": 3,
+      "AUX": 3,
+      "SCONJ": 2,
+      "CCONJ": 2
+    },
+    "_meta": {
+      "source": "ESPN",
+      "date": "2025-03-22",
+      "id": 5
+    }
+  },
+  {
+    "title": "US Senate Passes Landmark Bipartisan Climate Bill",
+    "word_count": 192,
+    "sentence_count": 8,
+    "topic": "Politics",
+    "topic_scores": {
+      "Politics": 0.4386,
+      "Environment": 0.2895,
+      "Technology": 0.1754,
+      "Science": 0.0965,
+      "Business": 0.0,
+      "Sports": 0.0,
+      "Health": 0.0
+    },
+    "sentiment": {
+      "overall": "NEGATIVE",
+      "score": -1.0,
+      "pos_words": 0,
+      "neg_words": 1,
+      "sentences": [
+        {
+          "sentence": "US Senate Passes Landmark Bipartisan Climate Bill.",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "The United States Senate passed the Clean Future Act by a bipartisan vote of\n        62-38 on Tuesda",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "President Biden signed the bill into law hours after its passage, calling it\n        a defining mome",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "The legislation includes\n        major tax incentives for electric vehicles, offshore wind developme",
+          "sentiment": "NEGATIVE",
+          "pos_hits": 0,
+          "neg_hits": 1
+        },
+        {
+          "sentence": "Democratic Senator Chuck Schumer and Republican Senator Lisa Murkowski, who\n        co-sponsored the",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Environmental organizations including the Sierra Club\n        and Natural Resources Defense Council ",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "The American Petroleum Institute expressed disappointment with the bill's\n        fossil fuel provis",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        },
+        {
+          "sentence": "Economists at the Brookings Institution projected the legislation could create\n        up to 2.5 mil",
+          "sentiment": "NEUTRAL",
+          "pos_hits": 0,
+          "neg_hits": 0
+        }
+      ]
+    },
+    "entities": {
+      "GPE": [
+        "US"
+      ],
+      "PERSON": [
+        "Bill",
+        "Biden",
+        "Chuck Schumer",
+        "Lisa Murkowski"
+      ],
+      "ORG": [
+        "The United States Senate",
+        "Sierra Club",
+        "Natural Resources Defense Council",
+        "The American Petroleum Institute",
+        "the Brookings Institution"
+      ],
+      "LAW": [
+        "the Clean Future Act"
+      ],
+      "CARDINAL": [
+        "62-38",
+        "2.5 million"
+      ],
+      "DATE": [
+        "Tuesday",
+        "ten years",
+        "2035",
+        "the next decade"
+      ],
+      "NORP": [
+        "American",
+        "Democratic",
+        "Republican"
+      ],
+      "MONEY": [
+        "$500 billion"
+      ],
+      "PERCENT": [
+        "65%"
+      ]
+    },
+    "top_entities": [
+      [
+        "American",
+        "NORP",
+        2
+      ],
+      [
+        "US",
+        "GPE",
+        1
+      ],
+      [
+        "Bill",
+        "PERSON",
+        1
+      ],
+      [
+        "The United States Senate",
+        "ORG",
+        1
+      ],
+      [
+        "the Clean Future Act",
+        "LAW",
+        1
+      ]
+    ],
+    "keywords": [
+      [
+        "bill",
+        4
+      ],
+      [
+        "legislation",
+        4
+      ],
+      [
+        "climate",
+        3
+      ],
+      [
+        "american",
+        3
+      ],
+      [
+        "senate",
+        2
+      ],
+      [
+        "bipartisan",
+        2
+      ],
+      [
+        "clean",
+        2
+      ],
+      [
+        "vote",
+        2
+      ],
+      [
+        "energy",
+        2
+      ],
+      [
+        "carbon",
+        2
+      ]
+    ],
+    "noun_phrases": [
+      "US Senate",
+      "Landmark Bipartisan Climate Bill",
+      "The United States Senate",
+      "the Clean Future Act",
+      "a bipartisan vote",
+      "Tuesday",
+      "the most ambitious climate legislation",
+      "American\n        history",
+      "spending commitments",
+      "ten years"
+    ],
+    "verb_actions": [
+      {
+        "verb": "pass",
+        "subject": [
+          "Senate"
+        ],
+        "object": [
+          "Bill"
+        ],
+        "sent": "US Senate Passes Landmark Bipartisan Climate Bill...."
+      },
+      {
+        "verb": "pass",
+        "subject": [
+          "Senate"
+        ],
+        "object": [
+          "Act"
+        ],
+        "sent": "The United States Senate passed the Clean Future Act by a bipartisan vote of\n   ..."
+      },
+      {
+        "verb": "represent",
+        "subject": [],
+        "object": [
+          "legislation"
+        ],
+        "sent": "The United States Senate passed the Clean Future Act by a bipartisan vote of\n   ..."
+      },
+      {
+        "verb": "clean",
+        "subject": [],
+        "object": [
+          "energy"
+        ],
+        "sent": "The United States Senate passed the Clean Future Act by a bipartisan vote of\n   ..."
+      },
+      {
+        "verb": "reduce",
+        "subject": [],
+        "object": [
+          "emissions"
+        ],
+        "sent": "The United States Senate passed the Clean Future Act by a bipartisan vote of\n   ..."
+      },
+      {
+        "verb": "sign",
+        "subject": [
+          "Biden"
+        ],
+        "object": [
+          "bill"
+        ],
+        "sent": "President Biden signed the bill into law hours after its passage, calling it\n   ..."
+      },
+      {
+        "verb": "call",
+        "subject": [],
+        "object": [
+          "it"
+        ],
+        "sent": "President Biden signed the bill into law hours after its passage, calling it\n   ..."
+      },
+      {
+        "verb": "include",
+        "subject": [
+          "legislation"
+        ],
+        "object": [
+          "incentives"
+        ],
+        "sent": "The legislation includes\n        major tax incentives for electric vehicles, off..."
+      },
+      {
+        "verb": "fail",
+        "subject": [
+          "that"
+        ],
+        "object": [],
+        "sent": "The legislation includes\n        major tax incentives for electric vehicles, off..."
+      },
+      {
+        "verb": "meet",
+        "subject": [],
+        "object": [
+          "standards"
+        ],
+        "sent": "The legislation includes\n        major tax incentives for electric vehicles, off..."
+      }
+    ],
+    "pos_summary": {
+      "NOUN": 50,
+      "PROPN": 32,
+      "ADP": 22,
+      "VERB": 21,
+      "DET": 20,
+      "ADJ": 16,
+      "NUM": 9,
+      "PART": 5,
+      "CCONJ": 5,
+      "PRON": 5,
+      "ADV": 4,
+      "AUX": 2,
+      "SYM": 1
+    },
+    "_meta": {
+      "source": "Washington Post",
+      "date": "2025-03-19",
+      "id": 6
+    }
+  }
+]
